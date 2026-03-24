@@ -91,7 +91,7 @@ learnhub/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/learnhub.git
+git clone  https://github.com/Webghost01-NG/EduHub.git
 cd learnhub
 
 # 2. Install dependencies
@@ -119,28 +119,7 @@ npm run preview
 | `feature/enrollment` | Enrollment hook, course detail CTA, dashboard |
 | `feature/lesson-player` | Lesson page, video simulation, progress tracking |
 
-### Suggested commit history (≥ 12 commits)
 
-```
-feat: initialise Vite + React project
-feat: add global CSS design tokens and base styles
-feat: add course data and demo users
-feat: implement AuthContext with login/logout
-feat: add ProtectedRoute component
-feat: build Nav with auth-aware links
-feat: create HomePage with hero and stats
-feat: implement LoginPage with demo account autofill
-feat: add CatalogPage with search and category filters
-feat: add CourseDetailPage with curriculum list
-feat: implement enrollment with useEnrollment hook
-feat: build LessonPage with simulated video player
-feat: add progress tracking with useProgress hook
-feat: create DashboardPage with learning stats
-fix: persist progress across page refreshes
-chore: add README and .gitignore
-```
-
----
 
 ## 🧠 Engineering Notes
 
