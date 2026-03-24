@@ -151,7 +151,7 @@ export const COURSES_DATA = [
 ];
 
 export const DEMO_USERS = [
-  { id: "u1", email: "web@learnhub.io", password: "demo123", name: "Web Ghost", avatar: "WEBG" },
+  { id: "u1", email: "web@learnhub.io", password: "demo123", name: "Web Ghost", avatar: "WEB" },
   { id: "u2", email: "test@learnhub.io", password: "test123", name: "Ali Oye", avatar: "ALO" },
 ];
 
