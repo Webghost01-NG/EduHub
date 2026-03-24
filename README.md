@@ -14,8 +14,8 @@ Login → Browse Catalog → Enroll → Watch Lesson → Mark Complete → Track
 
 | User | Email | Password |
 |------|-------|----------|
-| Alex Johnson | demo@learnhub.io | demo123 |
-| Sam Taylor | test@learnhub.io | test123 |
+| WEB GHOST | web@learnhub.io | demo123 |
+| Ali Oye | test@learnhub.io | test123 |
 
 ---
 
@@ -108,16 +108,6 @@ npm run build
 npm run preview
 ```
 
----
-
-## 🌿 Branch Strategy
-
-| Branch | Purpose |
-|--------|---------|
-| `main` | Stable, production-ready code |
-| `feature/auth` | Login, logout, protected routes, AuthContext |
-| `feature/enrollment` | Enrollment hook, course detail CTA, dashboard |
-| `feature/lesson-player` | Lesson page, video simulation, progress tracking |
 
 
 
