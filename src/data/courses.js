@@ -31,7 +31,7 @@ export const COURSES_DATA = [
       "Build modern, performant web applications with React, hooks, context, and real-world patterns.",
     category: "Frontend",
     level: "Beginner",
-    instructor: "Sarah Chen",
+    instructor: "Ayinde Barrister Chen",
     rating: 4.8,
     students: 28600,
     duration: "12h 15m",
@@ -58,7 +58,7 @@ export const COURSES_DATA = [
       "Master NumPy, Pandas, Matplotlib and machine learning with scikit-learn through hands-on projects.",
     category: "Data Science",
     level: "Beginner",
-    instructor: "James Okafor",
+    instructor: "Musliu Haruna Ishola",
     rating: 4.7,
     students: 19800,
     duration: "15h 40m",
@@ -83,7 +83,7 @@ export const COURSES_DATA = [
       "Learn design thinking, wireframing, prototyping, and how to create beautiful user experiences.",
     category: "Design",
     level: "Beginner",
-    instructor: "Maya Patel",
+    instructor: "BRYMO",
     rating: 4.9,
     students: 8900,
     duration: "6h 20m",
@@ -106,7 +106,7 @@ export const COURSES_DATA = [
       "Build production-ready REST APIs with Node.js, Express, JWT auth, and MongoDB integration.",
     category: "Backend",
     level: "Intermediate",
-    instructor: "Carlos Mendez",
+    instructor: "Saheed Osupa",
     rating: 4.8,
     students: 15200,
     duration: "10h 50m",
@@ -131,7 +131,7 @@ export const COURSES_DATA = [
       "Master TypeScript's type system, generics, decorators, and advanced patterns for large codebases.",
     category: "Programming",
     level: "Advanced",
-    instructor: "Emma Wilson",
+    instructor: "Ayinla Omowura",
     rating: 4.9,
     students: 7300,
     duration: "7h 15m",
@@ -151,8 +151,8 @@ export const COURSES_DATA = [
 ];
 
 export const DEMO_USERS = [
-  { id: "u1", email: "demo@learnhub.io", password: "demo123", name: "Alex Johnson", avatar: "AJ" },
-  { id: "u2", email: "test@learnhub.io", password: "test123", name: "Sam Taylor", avatar: "ST" },
+  { id: "u1", email: "web@learnhub.io", password: "demo123", name: "Web Ghost", avatar: "WEBG" },
+  { id: "u2", email: "test@learnhub.io", password: "test123", name: "Ali Oye", avatar: "ALO" },
 ];
 
 export const CATEGORIES = ["All", "Programming", "Frontend", "Backend", "Data Science", "Design"];

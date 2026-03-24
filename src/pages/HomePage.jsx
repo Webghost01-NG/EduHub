@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <div>
       <div className="hero">
-        <div className="hero-tag fade-up">🎓 Learn Without Limits</div>
+        <div className="hero-tag fade-up"> Learn Without Limits</div>
 
         <h1 className="fade-up fade-up-d1">
           Master Skills That

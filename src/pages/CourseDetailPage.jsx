@@ -208,7 +208,7 @@ export default function CourseDetailPage({ enrollmentData }) {
                     style={{ width: "100%", justifyContent: "center", marginBottom: 12 }}
                     onClick={handleEnroll}
                   >
-                    🎓 Enroll Now — Free
+                     Enroll Now — Free
                   </button>
                   <div style={{ fontSize: 12, color: "var(--text3)", textAlign: "center", lineHeight: 1.6 }}>
                     ✓ Lifetime access &nbsp;·&nbsp; ✓ Progress tracking
