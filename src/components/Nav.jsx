@@ -77,7 +77,7 @@ export default function Nav() {
                   style={{ width: "100%", textAlign: "left" }}
                   onClick={() => go("/dashboard")}
                 >
-                  📚 My Learning
+                   My Learning
                 </button>
                 <button
                   className="nav-link"
@@ -88,7 +88,7 @@ export default function Nav() {
                     go("/");
                   }}
                 >
-                  🚪 Sign Out
+                   Sign Out
                 </button>
               </div>
             )}
